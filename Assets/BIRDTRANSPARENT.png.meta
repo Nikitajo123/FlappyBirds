@@ -1,0 +1,1820 @@
+fileFormatVersion: 2
+guid: 2359e6afbef8bf54fa24c0d937dee0de
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2659629638075638338
+    second: BIRDTRANSPARENT_0
+  - first:
+      213: -6773458644848454552
+    second: BIRDTRANSPARENT_1
+  - first:
+      213: -3704724758694092462
+    second: BIRDTRANSPARENT_2
+  - first:
+      213: -1699648368053098057
+    second: BIRDTRANSPARENT_3
+  - first:
+      213: 5444446740432838857
+    second: BIRDTRANSPARENT_4
+  - first:
+      213: 6036642924827618269
+    second: BIRDTRANSPARENT_5
+  - first:
+      213: -7653860960563903158
+    second: BIRDTRANSPARENT_6
+  - first:
+      213: -4674756476007821137
+    second: BIRDTRANSPARENT_7
+  - first:
+      213: 1967416937563796122
+    second: BIRDTRANSPARENT_8
+  - first:
+      213: 3972908446871102317
+    second: BIRDTRANSPARENT_9
+  - first:
+      213: -2006614928635148983
+    second: BIRDTRANSPARENT_10
+  - first:
+      213: -3767432906706623190
+    second: BIRDTRANSPARENT_11
+  - first:
+      213: -9005381404597049265
+    second: BIRDTRANSPARENT_12
+  - first:
+      213: 3221355393212736842
+    second: BIRDTRANSPARENT_13
+  - first:
+      213: -7615988742111255914
+    second: BIRDTRANSPARENT_14
+  - first:
+      213: 8952787454604935484
+    second: BIRDTRANSPARENT_15
+  - first:
+      213: 5876466786359373441
+    second: BIRDTRANSPARENT_16
+  - first:
+      213: 1993219236364146670
+    second: BIRDTRANSPARENT_17
+  - first:
+      213: 3459736393380766935
+    second: BIRDTRANSPARENT_18
+  - first:
+      213: -9092069339978277814
+    second: BIRDTRANSPARENT_19
+  - first:
+      213: -5498140885723003121
+    second: BIRDTRANSPARENT_20
+  - first:
+      213: 2058846422452635961
+    second: BIRDTRANSPARENT_21
+  - first:
+      213: -5578813121607016086
+    second: BIRDTRANSPARENT_22
+  - first:
+      213: -5781159932270838777
+    second: BIRDTRANSPARENT_23
+  - first:
+      213: -8228609526824424384
+    second: BIRDTRANSPARENT_24
+  - first:
+      213: 5367374108776377284
+    second: BIRDTRANSPARENT_25
+  - first:
+      213: -6678361789620415813
+    second: BIRDTRANSPARENT_26
+  - first:
+      213: 1094720714105690552
+    second: BIRDTRANSPARENT_27
+  - first:
+      213: 5066844372600768866
+    second: BIRDTRANSPARENT_28
+  - first:
+      213: -475929348297756193
+    second: BIRDTRANSPARENT_29
+  - first:
+      213: 674463587988692836
+    second: BIRDTRANSPARENT_30
+  - first:
+      213: 9202037988711082086
+    second: BIRDTRANSPARENT_31
+  - first:
+      213: -6086597019100885320
+    second: BIRDTRANSPARENT_32
+  - first:
+      213: 5375289800787457962
+    second: BIRDTRANSPARENT_33
+  - first:
+      213: 5380807708423027276
+    second: BIRDTRANSPARENT_34
+  - first:
+      213: 5740099287786127262
+    second: BIRDTRANSPARENT_35
+  - first:
+      213: -3020156499721453811
+    second: BIRDTRANSPARENT_36
+  - first:
+      213: -2902987286135443231
+    second: BIRDTRANSPARENT_37
+  - first:
+      213: -2851940574773354883
+    second: BIRDTRANSPARENT_38
+  - first:
+      213: -596802956091028974
+    second: BIRDTRANSPARENT_39
+  - first:
+      213: -7932333715710684394
+    second: BIRDTRANSPARENT_40
+  - first:
+      213: -8553531530934930603
+    second: BIRDTRANSPARENT_41
+  - first:
+      213: 1705392323289038029
+    second: BIRDTRANSPARENT_42
+  - first:
+      213: -7037111975055551585
+    second: BIRDTRANSPARENT_43
+  - first:
+      213: -850444144054344907
+    second: BIRDTRANSPARENT_44
+  - first:
+      213: -486418976281830448
+    second: BIRDTRANSPARENT_45
+  - first:
+      213: -3565985895174843152
+    second: BIRDTRANSPARENT_46
+  - first:
+      213: -4668416185906540438
+    second: BIRDTRANSPARENT_47
+  - first:
+      213: -7099055188090821998
+    second: BIRDTRANSPARENT_48
+  - first:
+      213: -8183758029555423825
+    second: BIRDTRANSPARENT_49
+  - first:
+      213: -4466767354469766860
+    second: BIRDTRANSPARENT_50
+  - first:
+      213: 8276985622341595400
+    second: BIRDTRANSPARENT_51
+  - first:
+      213: 3836901828714635958
+    second: BIRDTRANSPARENT_52
+  - first:
+      213: -5853912811624691957
+    second: BIRDTRANSPARENT_53
+  - first:
+      213: 8676555729468391499
+    second: BIRDTRANSPARENT_54
+  - first:
+      213: -1514779596659692550
+    second: BIRDTRANSPARENT_55
+  - first:
+      213: 8556536468249226818
+    second: BIRDTRANSPARENT_56
+  - first:
+      213: 1830828848927131001
+    second: BIRDTRANSPARENT_57
+  - first:
+      213: 2519433697961194133
+    second: BIRDTRANSPARENT_58
+  - first:
+      213: 5891370339941888112
+    second: BIRDTRANSPARENT_59
+  - first:
+      213: 2201104220803041606
+    second: BIRDTRANSPARENT_60
+  - first:
+      213: -3405730035883179563
+    second: BIRDTRANSPARENT_61
+  - first:
+      213: -7215849230450933842
+    second: BIRDTRANSPARENT_62
+  - first:
+      213: -7992333810786887410
+    second: BIRDTRANSPARENT_63
+  - first:
+      213: -5620567625053396247
+    second: BIRDTRANSPARENT_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 600
+        height: 333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24269938017e8e420800000000000000
+      internalID: 2659629638075638338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 309
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8645205ff37dff1a0800000000000000
+      internalID: -6773458644848454552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_2
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 286
+        width: 525
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251a17fd57c269cc0800000000000000
+      internalID: -3704724758694092462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_3
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 326
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b96f1b70d2a968e0800000000000000
+      internalID: -1699648368053098057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_4
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 326
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0680ae67f8e8b40800000000000000
+      internalID: 5444446740432838857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_5
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 315
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddba932b1c676c350800000000000000
+      internalID: 6036642924827618269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 600
+        height: 298
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45cb5d120608c590800000000000000
+      internalID: -7653860960563903158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_7
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 295
+        width: 27
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0d814c0cdef1fb0800000000000000
+      internalID: -4674756476007821137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_8
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 297
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92b398e74bad4b10800000000000000
+      internalID: 1967416937563796122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_9
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 297
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63a6ecde2b922730800000000000000
+      internalID: 3972908446871102317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_10
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 288
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945c4b99a521724e0800000000000000
+      internalID: -2006614928635148983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_11
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 288
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2562a86bb367bbc0800000000000000
+      internalID: -3767432906706623190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_12
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 270
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48a5183355760380800000000000000
+      internalID: -9005381404597049265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_13
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 279
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45ebb3a9ad84bc20800000000000000
+      internalID: 3221355393212736842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_14
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 283
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692a51d17929e4690800000000000000
+      internalID: -7615988742111255914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_15
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 271
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c310d4d81c0be3c70800000000000000
+      internalID: 8952787454604935484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_16
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 279
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ee45748676d8150800000000000000
+      internalID: 5876466786359373441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_17
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 264
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7d5feb55659ab10800000000000000
+      internalID: 1993219236364146670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_18
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 248
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4a3f75be3730030800000000000000
+      internalID: 3459736393380766935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_19
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 235
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cdf5d6b1b72d180800000000000000
+      internalID: -9092069339978277814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_20
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 261
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07cd6daefda2b3b0800000000000000
+      internalID: -5498140885723003121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_21
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 250
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9398f59b9ed729c10800000000000000
+      internalID: 2058846422452635961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_22
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 262
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61635216031492b0800000000000000
+      internalID: -5578813121607016086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_23
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 235
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c7647eba135cfa0800000000000000
+      internalID: -5781159932270838777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_24
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 251
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c2c3e7b3b1ecd80800000000000000
+      internalID: -8228609526824424384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_25
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 174
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbae3a705ebc7a40800000000000000
+      internalID: 5367374108776377284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_26
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 228
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb21228f551b153a0800000000000000
+      internalID: -6678361789620415813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_27
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 217
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9188c70ba313f00800000000000000
+      internalID: 1094720714105690552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_28
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 217
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2694e019c1c015640800000000000000
+      internalID: 5066844372600768866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_29
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 173
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1778087c82569f0800000000000000
+      internalID: -475929348297756193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_30
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 175
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f50005f0d2c5900800000000000000
+      internalID: 674463587988692836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_31
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 161
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66826c6dbc434bf70800000000000000
+      internalID: 9202037988711082086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_32
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 144
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be4a816240188ba0800000000000000
+      internalID: -6086597019100885320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_33
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 142
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa777b4289dd89a40800000000000000
+      internalID: 5375289800787457962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_34
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 115
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4afc312a187caa40800000000000000
+      internalID: 5380807708423027276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_35
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 111
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ff6ffc3ede8af40800000000000000
+      internalID: 5740099287786127262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_36
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 104
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ff30c3aaf3616d0800000000000000
+      internalID: -3020156499721453811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_37
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 95
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0fb66a17486b7d0800000000000000
+      internalID: -2902987286135443231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_38
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 99
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e5c10582fdb68d0800000000000000
+      internalID: -2851940574773354883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_39
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 111
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a8a499fdab7b7f0800000000000000
+      internalID: -596802956091028974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_40
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 99
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613d53b4380bae190800000000000000
+      internalID: -7932333715710684394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_41
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 97
+        width: 16
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55335832460cb4980800000000000000
+      internalID: -8553531530934930603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_42
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 79
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc32505845caa710800000000000000
+      internalID: 1705392323289038029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 67
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f939a2261f7275e90800000000000000
+      internalID: -7037111975055551585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_44
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 64
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533645c8e8d9234f0800000000000000
+      internalID: -850444144054344907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_45
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 64
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db56baa484ef39f0800000000000000
+      internalID: -486418976281830448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_46
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 68
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4dc04c8b2138ec0800000000000000
+      internalID: -3565985895174843152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_47
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 63
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a605b579634763fb0800000000000000
+      internalID: -4668416185906540438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_48
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 57
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292e3f83be61b7d90800000000000000
+      internalID: -7099055188090821998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 41
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa529987e637d6e80800000000000000
+      internalID: -8183758029555423825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_50
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 42
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439a48ec1cad202c0800000000000000
+      internalID: -4466767354469766860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_51
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 41
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801bfa6f192cdd270800000000000000
+      internalID: 8276985622341595400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_52
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 44
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2259a62e96f3530800000000000000
+      internalID: 3836901828714635958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_53
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 34
+        width: 13
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07800d2059b2cea0800000000000000
+      internalID: -5853912811624691957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_54
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 23
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4008d03771596870800000000000000
+      internalID: 8676555729468391499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_55
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 23
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbe6148bfb6afae0800000000000000
+      internalID: -1514779596659692550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_56
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 6
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24eaba9559ceeb670800000000000000
+      internalID: 8556536468249226818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_57
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 5
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975c6d05329686910800000000000000
+      internalID: 1830828848927131001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_58
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592302a8993d6f220800000000000000
+      internalID: 2519433697961194133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_59
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07032804c1a52c150800000000000000
+      internalID: 5891370339941888112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_60
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649049a70a4eb8e10800000000000000
+      internalID: 2201104220803041606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_61
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d10e42a39a6cb0d0800000000000000
+      internalID: -3405730035883179563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_62
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf323a2b572cdb90800000000000000
+      internalID: -7215849230450933842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_63
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0914b98eb6851190800000000000000
+      internalID: -7992333810786887410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BIRDTRANSPARENT_64
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2a1a8268bbff1b0800000000000000
+      internalID: -5620567625053396247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8903b693d522c4e4f9e70def85440aab
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BIRDTRANSPARENT_0: 2659629638075638338
+      BIRDTRANSPARENT_1: -6773458644848454552
+      BIRDTRANSPARENT_10: -2006614928635148983
+      BIRDTRANSPARENT_11: -3767432906706623190
+      BIRDTRANSPARENT_12: -9005381404597049265
+      BIRDTRANSPARENT_13: 3221355393212736842
+      BIRDTRANSPARENT_14: -7615988742111255914
+      BIRDTRANSPARENT_15: 8952787454604935484
+      BIRDTRANSPARENT_16: 5876466786359373441
+      BIRDTRANSPARENT_17: 1993219236364146670
+      BIRDTRANSPARENT_18: 3459736393380766935
+      BIRDTRANSPARENT_19: -9092069339978277814
+      BIRDTRANSPARENT_2: -3704724758694092462
+      BIRDTRANSPARENT_20: -5498140885723003121
+      BIRDTRANSPARENT_21: 2058846422452635961
+      BIRDTRANSPARENT_22: -5578813121607016086
+      BIRDTRANSPARENT_23: -5781159932270838777
+      BIRDTRANSPARENT_24: -8228609526824424384
+      BIRDTRANSPARENT_25: 5367374108776377284
+      BIRDTRANSPARENT_26: -6678361789620415813
+      BIRDTRANSPARENT_27: 1094720714105690552
+      BIRDTRANSPARENT_28: 5066844372600768866
+      BIRDTRANSPARENT_29: -475929348297756193
+      BIRDTRANSPARENT_3: -1699648368053098057
+      BIRDTRANSPARENT_30: 674463587988692836
+      BIRDTRANSPARENT_31: 9202037988711082086
+      BIRDTRANSPARENT_32: -6086597019100885320
+      BIRDTRANSPARENT_33: 5375289800787457962
+      BIRDTRANSPARENT_34: 5380807708423027276
+      BIRDTRANSPARENT_35: 5740099287786127262
+      BIRDTRANSPARENT_36: -3020156499721453811
+      BIRDTRANSPARENT_37: -2902987286135443231
+      BIRDTRANSPARENT_38: -2851940574773354883
+      BIRDTRANSPARENT_39: -596802956091028974
+      BIRDTRANSPARENT_4: 5444446740432838857
+      BIRDTRANSPARENT_40: -7932333715710684394
+      BIRDTRANSPARENT_41: -8553531530934930603
+      BIRDTRANSPARENT_42: 1705392323289038029
+      BIRDTRANSPARENT_43: -7037111975055551585
+      BIRDTRANSPARENT_44: -850444144054344907
+      BIRDTRANSPARENT_45: -486418976281830448
+      BIRDTRANSPARENT_46: -3565985895174843152
+      BIRDTRANSPARENT_47: -4668416185906540438
+      BIRDTRANSPARENT_48: -7099055188090821998
+      BIRDTRANSPARENT_49: -8183758029555423825
+      BIRDTRANSPARENT_5: 6036642924827618269
+      BIRDTRANSPARENT_50: -4466767354469766860
+      BIRDTRANSPARENT_51: 8276985622341595400
+      BIRDTRANSPARENT_52: 3836901828714635958
+      BIRDTRANSPARENT_53: -5853912811624691957
+      BIRDTRANSPARENT_54: 8676555729468391499
+      BIRDTRANSPARENT_55: -1514779596659692550
+      BIRDTRANSPARENT_56: 8556536468249226818
+      BIRDTRANSPARENT_57: 1830828848927131001
+      BIRDTRANSPARENT_58: 2519433697961194133
+      BIRDTRANSPARENT_59: 5891370339941888112
+      BIRDTRANSPARENT_6: -7653860960563903158
+      BIRDTRANSPARENT_60: 2201104220803041606
+      BIRDTRANSPARENT_61: -3405730035883179563
+      BIRDTRANSPARENT_62: -7215849230450933842
+      BIRDTRANSPARENT_63: -7992333810786887410
+      BIRDTRANSPARENT_64: -5620567625053396247
+      BIRDTRANSPARENT_7: -4674756476007821137
+      BIRDTRANSPARENT_8: 1967416937563796122
+      BIRDTRANSPARENT_9: 3972908446871102317
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
