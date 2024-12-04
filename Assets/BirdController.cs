@@ -7,14 +7,18 @@ public class BirdController : MonoBehaviour
     public float rotationFactor = 5f;   // Tilt based on vertical velocity.
 
     private Rigidbody2D rb;
-    public AudioClip flapSound;         // Sound played when the bird flaps.
     private AudioSource audioSource;    // Audio source for sound effects.
     private bool isGameOver = false;    // Tracks if the game is over.
+
+    public AudioClip flapSound;         // Sound played when the bird flaps.
+
+    private Animator animator;          // Animator for the bird's animations.
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         audioSource = GetComponent<AudioSource>();
+        animator = GetComponent<Animator>();  // Get the Animator component attached to the bird.
     }
 
     void Update()
@@ -26,6 +30,8 @@ public class BirdController : MonoBehaviour
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, flapStrength); // Add vertical velocity.
             audioSource.PlayOneShot(flapSound);                    // Play flap sound.
+
+            animator.SetTrigger("Flap");  // Trigger the flap animation only when space is pressed.
         }
 
         // Adjust bird's rotation based on vertical velocity.
