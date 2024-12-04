@@ -6,7 +6,6 @@ public class ResumeButton : MonoBehaviour
 
     public void OnResumeButtonClicked()
     {
-        // Called when the Resume button is clicked
         if (pauseWindowController != null)
         {
             pauseWindowController.ResumeGame();

@@ -7,12 +7,12 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\BirdController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\slonController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\slonController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\PauseWindowController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\PauseWindowController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\PauseButtonController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\PauseButtonController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\ResumeButton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -40,33 +40,34 @@
               "RelativeDocumentMoniker": "Assets\\BirdController.cs",
               "ToolTip": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\BirdController.cs",
               "RelativeToolTip": "Assets\\BirdController.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAACEAAAAlAAAA",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAowEQAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-04T16:51:06.708Z",
+              "WhenOpened": "2024-12-04T19:02:37.462Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "slonController.cs",
-              "DocumentMoniker": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\slonController.cs",
-              "RelativeDocumentMoniker": "Assets\\slonController.cs",
-              "ToolTip": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\slonController.cs",
-              "RelativeToolTip": "Assets\\slonController.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-02T16:24:35.43Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "PauseWindowController.cs",
               "DocumentMoniker": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\PauseWindowController.cs",
               "RelativeDocumentMoniker": "Assets\\PauseWindowController.cs",
               "ToolTip": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\PauseWindowController.cs",
               "RelativeToolTip": "Assets\\PauseWindowController.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAACYAAAAkAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-01T18:43:46.914Z"
+              "WhenOpened": "2024-12-04T18:32:58.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PauseButtonController.cs",
+              "DocumentMoniker": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\PauseButtonController.cs",
+              "RelativeDocumentMoniker": "Assets\\PauseButtonController.cs",
+              "ToolTip": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\PauseButtonController.cs",
+              "RelativeToolTip": "Assets\\PauseButtonController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T18:32:26.48Z"
             },
             {
               "$type": "Document",
@@ -76,7 +77,7 @@
               "RelativeDocumentMoniker": "Assets\\ResumeButton.cs",
               "ToolTip": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\ResumeButton.cs",
               "RelativeToolTip": "Assets\\ResumeButton.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAyAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-12-01T17:56:02.398Z"
             }

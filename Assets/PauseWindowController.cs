@@ -4,19 +4,17 @@ using UnityEngine;
 
 public class PauseWindowController : MonoBehaviour
 {
-    public GameObject PauseWindow; // Assign the Pause Window GameObject in the Inspector
+    public GameObject PauseWindow; 
 
     private bool isPaused = false;
 
     void Start()
     {
-        // Ensure the pause window is hidden when the game starts
         PauseWindow.SetActive(false);
     }
 
     void Update()
     {
-        // Check if the player presses the pause button (default is Escape key)
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             TogglePause();
