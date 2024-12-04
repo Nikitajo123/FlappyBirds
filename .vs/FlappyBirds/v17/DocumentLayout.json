@@ -1,18 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\pesov\\FlappyBirds\\",
+  "WorkspaceRootPath": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pesov\\FlappyBirds\\Assets\\PipeSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\PipeSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\slonController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\slonController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pesov\\FlappyBirds\\Assets\\BirdController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\BirdController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\PauseWindowController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\PauseWindowController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pesov\\FlappyBirds\\Assets\\GroundSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\GroundSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\ResumeButton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\ResumeButton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,45 +26,44 @@
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "PipeSpawner.cs",
-              "DocumentMoniker": "C:\\Users\\pesov\\FlappyBirds\\Assets\\PipeSpawner.cs",
-              "RelativeDocumentMoniker": "Assets\\PipeSpawner.cs",
-              "ToolTip": "C:\\Users\\pesov\\FlappyBirds\\Assets\\PipeSpawner.cs",
-              "RelativeToolTip": "Assets\\PipeSpawner.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Title": "slonController.cs",
+              "DocumentMoniker": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\slonController.cs",
+              "RelativeDocumentMoniker": "Assets\\slonController.cs",
+              "ToolTip": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\slonController.cs",
+              "RelativeToolTip": "Assets\\slonController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T22:37:22.247Z",
+              "WhenOpened": "2024-12-02T16:24:35.43Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "GroundSpawner.cs",
-              "DocumentMoniker": "C:\\Users\\pesov\\FlappyBirds\\Assets\\GroundSpawner.cs",
-              "RelativeDocumentMoniker": "Assets\\GroundSpawner.cs",
-              "ToolTip": "C:\\Users\\pesov\\FlappyBirds\\Assets\\GroundSpawner.cs",
-              "RelativeToolTip": "Assets\\GroundSpawner.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAgwCcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T22:36:57.452Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "BirdController.cs",
-              "DocumentMoniker": "C:\\Users\\pesov\\FlappyBirds\\Assets\\BirdController.cs",
-              "RelativeDocumentMoniker": "Assets\\BirdController.cs",
-              "ToolTip": "C:\\Users\\pesov\\FlappyBirds\\Assets\\BirdController.cs",
-              "RelativeToolTip": "Assets\\BirdController.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAkwDcAAAAAAAAAAAAAAA==",
+              "Title": "PauseWindowController.cs",
+              "DocumentMoniker": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\PauseWindowController.cs",
+              "RelativeDocumentMoniker": "Assets\\PauseWindowController.cs",
+              "ToolTip": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\PauseWindowController.cs",
+              "RelativeToolTip": "Assets\\PauseWindowController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-17T23:39:53.244Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-01T18:43:46.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResumeButton.cs",
+              "DocumentMoniker": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\ResumeButton.cs",
+              "RelativeDocumentMoniker": "Assets\\ResumeButton.cs",
+              "ToolTip": "C:\\Users\\HomePC\\Documents\\GitHub\\FlappyBirds\\Assets\\ResumeButton.cs",
+              "RelativeToolTip": "Assets\\ResumeButton.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-01T17:56:02.398Z"
             }
           ]
         }

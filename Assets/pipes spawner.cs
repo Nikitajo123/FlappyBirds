@@ -38,4 +38,6 @@ public class PipeSpawner : MonoBehaviour
         Vector3 spawnPosition = new Vector3(bird.position.x + spawnDistance, gapYPosition, 0);
         Instantiate(pipePrefab, spawnPosition, Quaternion.identity);
     }
+
+
 }

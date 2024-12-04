@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      plavo dole_0: 3269143852103639908
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

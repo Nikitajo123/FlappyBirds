@@ -1,18 +1,20 @@
 ﻿using UnityEngine;
-using UnityEngine.UI;
 
-public class PauseWindowController : MonoBehaviour
+public class ResumeButton : MonoBehaviour
 {
-    public GameObject pauseWindow;  // Reference to the pause window UI
+    public PauseWindowController pauseWindowController; 
 
     public void OnResumeButtonClicked()
     {
-        // Hide the pause window
-        if (pauseWindow != null)
+        // Called when the Resume button is clicked
+        if (pauseWindowController != null)
         {
-            pauseWindow.SetActive(false);
+            pauseWindowController.ResumeGame();
         }
-        // Resume the game
-        Time.timeScale = 1f;
+        else
+        {
+            Debug.LogWarning("PauseWindowController reference is missing!");
+        }
     }
+
 }

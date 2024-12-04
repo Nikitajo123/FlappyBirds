@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      pingvin dole_0: 6185263631348216635
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      plavo gore_0: -7509877474852958947
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
