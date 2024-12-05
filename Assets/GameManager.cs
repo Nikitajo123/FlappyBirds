@@ -1,0 +1,15 @@
+using UnityEngine;
+
+public class GameManager : MonoBehaviour
+{
+    public GameObject selectedskin;
+    public GameObject Player;
+
+    private Sprite playersprite;
+
+    void Start()
+    {
+        playersprite = selectedskin.GetComponent<SpriteRenderer>().sprite;
+        Player.GetComponent<SpriteRenderer>().sprite = playersprite;
+    }
+}
