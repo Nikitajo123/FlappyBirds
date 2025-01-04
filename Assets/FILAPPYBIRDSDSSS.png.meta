@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: f1ea2f2f68246754b88771c5dfd8aa21
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6294279147980464815
+    second: FILAPPYBIRDSDSSS_0
+  - first:
+      213: 8521242942333013378
+    second: FILAPPYBIRDSDSSS_1
+  - first:
+      213: -426106393020802570
+    second: FILAPPYBIRDSDSSS_2
+  - first:
+      213: 8613488270364934033
+    second: FILAPPYBIRDSDSSS_3
+  - first:
+      213: 6611672507647774384
+    second: FILAPPYBIRDSDSSS_4
+  - first:
+      213: -1196179424399917410
+    second: FILAPPYBIRDSDSSS_5
+  - first:
+      213: -2304798906827402310
+    second: FILAPPYBIRDSDSSS_6
+  - first:
+      213: -7054207378659327203
+    second: FILAPPYBIRDSDSSS_7
+  - first:
+      213: -5211594890565855254
+    second: FILAPPYBIRDSDSSS_8
+  - first:
+      213: 1436377314803382730
+    second: FILAPPYBIRDSDSSS_9
+  - first:
+      213: -667708244488965971
+    second: FILAPPYBIRDSDSSS_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FILAPPYBIRDSDSSS_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 92
+        width: 366
+        height: 284
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2268c5985c95750800000000000000
+      internalID: 6294279147980464815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FILAPPYBIRDSDSSS_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 262
+        width: 52
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d409efe49814670800000000000000
+      internalID: 8521242942333013378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FILAPPYBIRDSDSSS_2
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 262
+        width: 52
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9d87f3e7a261af0800000000000000
+      internalID: -426106393020802570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FILAPPYBIRDSDSSS_3
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 262
+        width: 52
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f781812f1498770800000000000000
+      internalID: 8613488270364934033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FILAPPYBIRDSDSSS_4
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 262
+        width: 52
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0becf859d1161cb50800000000000000
+      internalID: 6611672507647774384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FILAPPYBIRDSDSSS_5
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 262
+        width: 52
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ef201b621566fe0800000000000000
+      internalID: -1196179424399917410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FILAPPYBIRDSDSSS_6
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 99
+        width: 65
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab318d70b95b300e0800000000000000
+      internalID: -2304798906827402310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FILAPPYBIRDSDSSS_7
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 99
+        width: 15
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13421f83cb6a1e90800000000000000
+      internalID: -7054207378659327203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FILAPPYBIRDSDSSS_8
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 99
+        width: 52
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7d49a2f02bca7b0800000000000000
+      internalID: -5211594890565855254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FILAPPYBIRDSDSSS_9
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 99
+        width: 52
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9f84cbe890fe310800000000000000
+      internalID: 1436377314803382730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FILAPPYBIRDSDSSS_10
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 99
+        width: 65
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0b2a9a3e2dbb6f0800000000000000
+      internalID: -667708244488965971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5891d44aa6984b04a905e79c2c0e4c86
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FILAPPYBIRDSDSSS_0: 6294279147980464815
+      FILAPPYBIRDSDSSS_1: 8521242942333013378
+      FILAPPYBIRDSDSSS_10: -667708244488965971
+      FILAPPYBIRDSDSSS_2: -426106393020802570
+      FILAPPYBIRDSDSSS_3: 8613488270364934033
+      FILAPPYBIRDSDSSS_4: 6611672507647774384
+      FILAPPYBIRDSDSSS_5: -1196179424399917410
+      FILAPPYBIRDSDSSS_6: -2304798906827402310
+      FILAPPYBIRDSDSSS_7: -7054207378659327203
+      FILAPPYBIRDSDSSS_8: -5211594890565855254
+      FILAPPYBIRDSDSSS_9: 1436377314803382730
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -14,12 +14,14 @@ public class BirdController : MonoBehaviour
     private bool isGameOver = false;
     private bool gameStarted = false;
     private float defaultGravityScale;
+    private GameManager gameManager; // Reference to the GameManager to handle game over logic
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         audioSource = GetComponent<AudioSource>();
         animator = GetComponent<Animator>();
+        gameManager = FindObjectOfType<GameManager>(); // Find the GameManager in the scene
 
         if (animator == null)
         {
@@ -65,7 +67,15 @@ public class BirdController : MonoBehaviour
         if (!isGameOver)
         {
             audioSource.PlayOneShot(hitSound); // Play the hit sound when colliding.
-            isGameOver = true; // Set the game over state.
+            isGameOver = true; // Set the game over state
+
+            // Stop the bird's movement
+            rb.linearVelocity = Vector2.zero; // Stop the bird's velocity
+            rb.angularVelocity = 0f; // Stop any rotation
+            rb.constraints = RigidbodyConstraints2D.FreezeAll; // Freeze position and rotation
+
+            // Trigger the game over logic from the GameManager
+            gameManager.GameOver();
         }
     }
 
@@ -75,7 +85,7 @@ public class BirdController : MonoBehaviour
         {
             gameStarted = true;
             rb.gravityScale = defaultGravityScale;
-            rb.linearVelocity = new Vector2(forwardSpeed, 0f); // Ensure initial forward movement.
+            rb.linearVelocity = new Vector2(forwardSpeed, 0f); // Ensure initial forward movement
         }
     }
 
@@ -84,4 +94,3 @@ public class BirdController : MonoBehaviour
         return isGameOver;
     }
 }
-

@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 24023f97c7a52274983db0f18399ce0a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2306026899476971044
+    second: IZBERIZIVAL_0
+  - first:
+      213: 6253504236368350666
+    second: IZBERIZIVAL_1
+  - first:
+      213: -9203712897124765193
+    second: IZBERIZIVAL_2
+  - first:
+      213: -2866151698701527265
+    second: IZBERIZIVAL_3
+  - first:
+      213: 179255153770151527
+    second: IZBERIZIVAL_4
+  - first:
+      213: -102333113357808694
+    second: IZBERIZIVAL_5
+  - first:
+      213: -4206531663557511092
+    second: IZBERIZIVAL_6
+  - first:
+      213: -367505816112406123
+    second: IZBERIZIVAL_7
+  - first:
+      213: -7018574844257557941
+    second: IZBERIZIVAL_8
+  - first:
+      213: -6332108427644761126
+    second: IZBERIZIVAL_9
+  - first:
+      213: 6898838265543569169
+    second: IZBERIZIVAL_10
+  - first:
+      213: 2623887148818041129
+    second: IZBERIZIVAL_11
+  - first:
+      213: 2236787819937832245
+    second: IZBERIZIVAL_12
+  - first:
+      213: -4923582177995843524
+    second: IZBERIZIVAL_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IZBERIZIVAL_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 500
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ef1d94f37a00020800000000000000
+      internalID: 2306026899476971044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IZBERIZIVAL_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 322
+        width: 108
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acdc22278f8e8c650800000000000000
+      internalID: 6253504236368350666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IZBERIZIVAL_2
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 316
+        width: 93
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1723822e7d54080800000000000000
+      internalID: -9203712897124765193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IZBERIZIVAL_3
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 322
+        width: 60
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17538e27326938d0800000000000000
+      internalID: -2866151698701527265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IZBERIZIVAL_4
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 320
+        width: 64
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76eb0a4dc97dc7200800000000000000
+      internalID: 179255153770151527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IZBERIZIVAL_5
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 323
+        width: 25
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb4c895390749ef0800000000000000
+      internalID: -102333113357808694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IZBERIZIVAL_6
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 264
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48b8393db56f95c0800000000000000
+      internalID: -4206531663557511092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IZBERIZIVAL_7
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 271
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591eab9486b56eaf0800000000000000
+      internalID: -367505816112406123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IZBERIZIVAL_8
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 100
+        width: 114
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42298a7d53099e90800000000000000
+      internalID: -7018574844257557941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IZBERIZIVAL_9
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 92
+        width: 22
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb0afa1fe4df18a0800000000000000
+      internalID: -6332108427644761126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IZBERIZIVAL_10
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 98
+        width: 77
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fa894d9d89dbf50800000000000000
+      internalID: 6898838265543569169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IZBERIZIVAL_11
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 88
+        width: 98
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929030cb57be96420800000000000000
+      internalID: 2623887148818041129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IZBERIZIVAL_12
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 81
+        width: 100
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d9055dbaaaa0f10800000000000000
+      internalID: 2236787819937832245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IZBERIZIVAL_13
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 12
+        width: 484
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c381d1a681cebabb0800000000000000
+      internalID: -4923582177995843524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 919ccd596b9a9a342ac7b8a079f580ae
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IZBERIZIVAL_0: 2306026899476971044
+      IZBERIZIVAL_1: 6253504236368350666
+      IZBERIZIVAL_10: 6898838265543569169
+      IZBERIZIVAL_11: 2623887148818041129
+      IZBERIZIVAL_12: 2236787819937832245
+      IZBERIZIVAL_13: -4923582177995843524
+      IZBERIZIVAL_2: -9203712897124765193
+      IZBERIZIVAL_3: -2866151698701527265
+      IZBERIZIVAL_4: 179255153770151527
+      IZBERIZIVAL_5: -102333113357808694
+      IZBERIZIVAL_6: -4206531663557511092
+      IZBERIZIVAL_7: -367505816112406123
+      IZBERIZIVAL_8: -7018574844257557941
+      IZBERIZIVAL_9: -6332108427644761126
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
