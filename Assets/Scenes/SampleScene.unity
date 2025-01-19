@@ -688,7 +688,7 @@ MonoBehaviour:
   birdController: {fileID: 1616132564}
   pipeSpawner: {fileID: 1269424888}
   scoreText: {fileID: 1990605448}
-  startDelay: 2
+  startDelay: 3.2
   highScoreText: {fileID: 1123119377}
 --- !u!4 &349539839
 Transform:
@@ -811,6 +811,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 342088640}
+  - {fileID: 1123119376}
   - {fileID: 404561277}
   - {fileID: 1285661881}
   - {fileID: 256472677}
@@ -2162,7 +2163,7 @@ RectTransform:
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1263922382}
+  m_Father: {fileID: 463918421}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
@@ -2362,7 +2363,6 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1123119376}
   - {fileID: 1990605446}
   - {fileID: 1615023706}
   - {fileID: 1640924379}
